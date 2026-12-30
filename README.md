@@ -28,8 +28,3 @@
 - **[VTU Exam Prep AI](https://vtu-exam-prep-ai.vercel.app)** — Syllabus-grounded RAG & MongoDB Atlas Vector Search study platform (Next.js 16, TypeScript, Gemini API, Zod).
 - **[MsgGenie](https://msg-genie.vercel.app)** — Anonymous feedback platform with NextAuth.js (Google & GitHub OAuth), MongoDB aggregation pipelines, and AI message suggestions.
 - **[Get Me A Chai](https://get-me-a-chai-xi.vercel.app)** — Creator tipping platform with Razorpay checkout and OAuth login.
-
----
-
-### 📊 Most Used Languages
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs?username=Manoj-kumar-gs&layout=compact&theme=default)
